@@ -1,0 +1,7 @@
+# Fuerza final de línea LF (estándar Linux) para archivos de código
+*.cc     text eol=lf
+*.cpp    text eol=lf
+*.h      text eol=lf
+*.py     text eol=lf
+*.yaml   text eol=lf
+*.launch text eol=lf
